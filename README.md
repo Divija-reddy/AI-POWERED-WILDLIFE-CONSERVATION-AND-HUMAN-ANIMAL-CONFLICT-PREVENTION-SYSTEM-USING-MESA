@@ -17,7 +17,6 @@ animals, rangers, poachers, and surveillance cameras.
 The system detects threats and automatically responds using intelligent decision-making
 and shortest-path logic.
 
----
 
 ## Objectives
 
@@ -27,7 +26,6 @@ and shortest-path logic.
 - Automatically dispatch rangers to threats
 - Visualize the entire system in real time
 
----
 
 ## System Architecture
 
@@ -44,7 +42,7 @@ and shortest-path logic.
 - Alert dashboard for detected threats
 - Display of species information and system statistics
 
----
+
 
 ## Agents in the System
 
@@ -60,7 +58,6 @@ and shortest-path logic.
 - **Ranger Agents**  
   Automatically selected and guided using A* pathfinding to respond to threats
 
----
 
 ##  Real-World Data Integration
 
@@ -68,9 +65,8 @@ The project integrates data from the **GBIF (Global Biodiversity Information Fac
 to fetch real species occurrence information.  
 This makes the simulation more realistic and data-driven.
 
----
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - Python
 - Mesa (Multi-Agent Simulation)
@@ -80,7 +76,6 @@ This makes the simulation more realistic and data-driven.
 - HTML Canvas
 - GBIF API
 
----
 
 ## Project Structure
 
