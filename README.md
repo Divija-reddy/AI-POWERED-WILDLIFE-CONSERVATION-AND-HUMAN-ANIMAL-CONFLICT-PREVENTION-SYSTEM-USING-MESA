@@ -87,7 +87,6 @@ project-root/
 └── requirements.txt
 
 
----
 
 ## How to Run the Project
 
@@ -114,8 +113,7 @@ pip install mesa flask flask-cors numpy requests
 python mesa_backend.py
 
 
-The backend will start running at:
-http://localhost:5000
+The backend will start running at a web page
 
 
 ⚠️ Keep this terminal running.
@@ -135,8 +133,7 @@ npm install
 npm start
 
 
-The application will open in the browser at:
-http://localhost:3000
+The application will open in the browser at a  web page
 
 
 ---
