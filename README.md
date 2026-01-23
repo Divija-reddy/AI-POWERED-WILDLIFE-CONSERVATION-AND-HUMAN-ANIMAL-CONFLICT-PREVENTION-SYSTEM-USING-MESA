@@ -80,11 +80,10 @@ This makes the simulation more realistic and data-driven.
 ## Project Structure
 
 project-root/
-│
-├── backend/ # Mesa simulation and Flask APIs
-├── frontend/ # React-based visualization
-├── README.md
-└── requirements.txt
+-backend/ # Mesa simulation and Flask APIs
+-frontend/ # React-based visualization
+-README.md
+- requirements.txt
 
 
 
@@ -98,7 +97,6 @@ and a **React-based frontend visualization**.
 - Node.js installed
 - Basic knowledge of terminal / command prompt
 
----
 
 ### Step 1: Run the Backend (Mesa Simulation)
 
@@ -118,7 +116,6 @@ The backend will start running at a web page
 
 ⚠️ Keep this terminal running.
 
----
 
 ### Step 2: Run the Frontend (React Visualization)
 
@@ -136,7 +133,6 @@ npm start
 The application will open in the browser at a  web page
 
 
----
 
 ### Step 3: Using the Simulation
 
@@ -149,7 +145,6 @@ The application will open in the browser at a  web page
   - Real-time alerts and statistics
 - Use **Pause / Reload** buttons to control the simulation
 
----
 
 ## Academic Context
 
@@ -157,7 +152,6 @@ The application will open in the browser at a  web page
 - **Semester**: 3rd Semester
 - **Project Type**: End-Semester Course Project
 
----
 
 ##  Conclusion
 
